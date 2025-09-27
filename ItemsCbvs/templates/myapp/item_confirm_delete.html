@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<h3>Delete the item {{ item.name}}</h3>
+<form method="post">
+     {% csrf_token %}
+     <input type="submit" class="btn btn-danger" value="delete">
+     <a href="/{{item.id }}" class="btn"> Cancel</a>
+</form>
+</body>
+</html>

@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<h2>Items list</h2>
+  {% for item in item_list %}
+  <ul>
+    <li><a href="/{{item.id }}">{{ item.name }}</a> </li>
+  </ul>
+  {% endfor %}<br>
+  <a href="/update/{{ item.id }}" class="button button-lg-success">Update</a>
+  <a href="/delete/{{ item.id }}" class="button button-lg-danger">Delete</a>
+</body>
+</html>
